@@ -20,7 +20,7 @@ Proyecto colaborativo de hackathon con datos sintéticos y aplicación local. No
 ### [RedSocial — prototipo frontend](https://github.com/Dad-zea/RedSocial)
 Prototipo en React para practicar interacciones de un feed. El estado se persiste en `localStorage`; no cuenta actualmente con backend, API propia ni cuentas sincronizadas.
 
-### [Proyecto integrador de nuevas tecnologías](https://github.com/Dad-zea/integrador_nt_miercoles20262_1)
+### [Proyecto integrador de nuevas tecnologías](https://github.com/victorcuadros31/integrador_nt_miercoles20262_1)
 Trabajo académico colaborativo. Participé en el proyecto y puedo explicar mi módulo y decisiones; la documentación y el estado deben leerse en el repositorio del equipo, no como producto individual terminado.
 
 ## Tecnologías con las que he trabajado
